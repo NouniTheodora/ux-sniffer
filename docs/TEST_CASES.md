@@ -1,4 +1,4 @@
-# UXSniffer — Manual Test Cases
+# UxSniffer — Manual Test Cases
 
 This document describes how to manually verify each UX smell inspection inside the sandbox IDE.
 
@@ -16,17 +16,17 @@ To verify a smell is registered: **Settings → Editor → Inspections → Vue.j
 
 ## Tool Window — Project-Wide Scan
 
-**What it does:** The UXSniffer tool window provides a one-click scan of the entire project. It finds all `.vue` files and runs every enabled inspection against them, displaying the results in a sortable table.
+**What it does:** The UxSniffer tool window provides a one-click scan of the entire project. It finds all `.vue` files and runs every enabled inspection against them, displaying the results in a sortable table.
 
 ### How to open
 
-The tool window appears in the **bottom panel** of the IDE with the tab label **UXSniffer**. If the tab is not visible, open it via `View → Tool Windows → UXSniffer`.
+The tool window appears in the **bottom panel** of the IDE with the tab label **UxSniffer**. If the tab is not visible, open it via `View → Tool Windows → UxSniffer`.
 
 ### Test case — basic scan
 
 1. Run `./gradlew runIde`.
 2. In the sandbox IDE, open the `src/test/testData/vue/` folder as a project (or create a project and copy the `.vue` files into it).
-3. Open the **UXSniffer** tool window from the bottom panel.
+3. Open the **UxSniffer** tool window from the bottom panel.
 4. Expected initial state: summary label reads *"Click 'Scan Project' to analyze all .vue files."* and the table is empty.
 5. Click **Scan Project**.
 6. Expected: the summary label briefly shows *"Scanning..."*, then updates to show a summary like *"X smell(s) found across Y file(s). Z distinct smell type(s) detected."*
@@ -46,7 +46,7 @@ The tool window appears in the **bottom panel** of the IDE with the tab label **
 ### Test case — scan with no Vue files
 
 1. Open or create an empty project (no `.vue` files).
-2. Open the **UXSniffer** tool window and click **Scan Project**.
+2. Open the **UxSniffer** tool window and click **Scan Project**.
 3. Expected: summary reads *"No UX smells found."* and the table remains empty.
 
 ### Test case — scan with clean files only
@@ -78,7 +78,7 @@ The tool window appears in the **bottom panel** of the IDE with the tab label **
 
 1. Run `./gradlew runIde`.
 2. Open a project with `.vue` files that trigger smells. Ensure there is **no** `.uxsnifferignore` file in the project root.
-3. Open the **UXSniffer** tool window and click **Scan Project**.
+3. Open the **UxSniffer** tool window and click **Scan Project**.
 4. Expected: all `.vue` files are scanned and findings appear as normal.
 
 ### Test case — ignore a specific file by name
@@ -153,7 +153,7 @@ The tool window appears in the **bottom panel** of the IDE with the tab label **
 
 1. Run `./gradlew runIde`.
 2. Open a project that contains `.ts` files with TypeScript smells (e.g., a file with `: any` annotations or an enum without explicit values).
-3. Open the **UXSniffer** tool window and click **Scan Project**.
+3. Open the **UxSniffer** tool window and click **Scan Project**.
 4. Expected: findings from `.ts` files appear in the results table alongside `.vue` file findings.
 
 ### Test case — only applicable smells on `.ts` files
@@ -220,7 +220,7 @@ The tool window appears in the **bottom panel** of the IDE with the tab label **
 
 1. Run `./gradlew runIde`.
 2. Open a project with `.vue` files that trigger smells.
-3. Open the **UXSniffer** tool window and click **Scan Project**.
+3. Open the **UxSniffer** tool window and click **Scan Project**.
 4. Click on any row in the findings table (single click).
 5. Expected: the bottom panel shows two tabs: **Overview & Fix** and **Cost Impact (N)** where N is the number of cost mappings.
 
@@ -275,7 +275,7 @@ The tool window appears in the **bottom panel** of the IDE with the tab label **
 
 1. Run `./gradlew runIde`.
 2. Open a project with multiple `.vue` files that trigger smells.
-3. Open the **UXSniffer** tool window, switch to the **Statistics** tab.
+3. Open the **UxSniffer** tool window, switch to the **Statistics** tab.
 4. Expected initial state: message reads *"Run a scan to see statistics."*
 5. Click **Scan Project**.
 6. Expected: the Statistics tab now shows:
@@ -332,7 +332,7 @@ The tool window appears in the **bottom panel** of the IDE with the tab label **
 
 ### Test case — export button disabled before scan
 
-1. Open the UXSniffer tool window.
+1. Open the UxSniffer tool window.
 2. Expected: the **Export Report** button is greyed out (disabled).
 3. Run a scan that finds smells.
 4. Expected: the **Export Report** button becomes enabled.
@@ -341,11 +341,11 @@ The tool window appears in the **bottom panel** of the IDE with the tab label **
 
 1. Run a scan with findings.
 2. Click **Export Report**.
-3. Expected: a save file dialog appears with a default filename `UXSniffer_Report.html`.
+3. Expected: a save file dialog appears with a default filename `UxSniffer_Report.html`.
 4. Choose a location and save.
 5. Expected: the file is created and opens automatically in the default browser.
 6. Verify the report contains:
-   - Title "UXSniffer Report" with the project name and generation timestamp.
+   - Title "UxSniffer Report" with the project name and generation timestamp.
    - **Five summary cards**: Total Smells, Files Affected, Smell Types, Internal Failure Costs (red accent), Appraisal Costs (blue accent).
    - **Doughnut chart** showing smell distribution by type (hover shows tooltips, legend on the right).
    - **Horizontal bar chart** showing quality cost breakdown by category (red bars for Internal Failure, blue for Appraisal).
@@ -356,7 +356,7 @@ The tool window appears in the **bottom panel** of the IDE with the tab label **
      - "Quality costs triggered" — bulleted list with color-coded cost badges (red "INTERNAL FAILURE" / blue "APPRAISAL")
    - **Files Ranked by Smell Count** table with columns: #, File, Smells, Failure Costs, Appraisal Costs, Total Costs.
    - **All Findings** table listing every finding with columns: #, Smell (with ID badge), File, Message.
-   - Footer with "Generated by UXSniffer" attribution.
+   - Footer with "Generated by UxSniffer" attribution.
 
 ### Test case — export chart interactivity
 
@@ -396,7 +396,7 @@ The tool window appears in the **bottom panel** of the IDE with the tab label **
 
 ### Test case — JSON export button disabled before scan
 
-1. Open the UXSniffer tool window.
+1. Open the UxSniffer tool window.
 2. Expected: the **Export JSON** button is greyed out (disabled).
 3. Run a scan that finds smells.
 4. Expected: the **Export JSON** button becomes enabled.
@@ -405,7 +405,7 @@ The tool window appears in the **bottom panel** of the IDE with the tab label **
 
 1. Run a scan with findings.
 2. Click **Export JSON**.
-3. Expected: a save file dialog appears with a default filename `UXSniffer_<projectName>.json`.
+3. Expected: a save file dialog appears with a default filename `UxSniffer_<projectName>.json`.
 4. Choose a location and save.
 5. Open the file in a text editor or JSON viewer.
 6. Expected: valid JSON with the following top-level keys:

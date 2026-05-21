@@ -14,8 +14,8 @@ import java.awt.*;
 
 public class LargeComponentInspection extends AbstractVueSmellInspection {
 
-    public static final int DEFAULT_SCRIPT_LOC_THRESHOLD = 128;
-    public static final int DEFAULT_FUNCTIONS_THRESHOLD = 4;
+    public static final int DEFAULT_SCRIPT_LOC_THRESHOLD = 116;
+    public static final int DEFAULT_FUNCTIONS_THRESHOLD = 2;
 
     private int scriptLocThreshold = DEFAULT_SCRIPT_LOC_THRESHOLD;
     private int functionsThreshold = DEFAULT_FUNCTIONS_THRESHOLD;

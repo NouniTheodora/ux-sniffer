@@ -2,8 +2,8 @@
   <div>Script block too long example</div>
 </template>
 
-<!-- SMELL: Large Component — script block exceeds 128 lines.
-     Expected warning: "Large component: script block has X lines (threshold: 128). Consider splitting logic into composables." -->
+<!-- SMELL: Large Component — script block exceeds 116 lines.
+     Expected warning: "Large component: script block has X lines (threshold: 116). Consider splitting logic into composables." -->
 
 <script setup>
 import { ref } from 'vue'

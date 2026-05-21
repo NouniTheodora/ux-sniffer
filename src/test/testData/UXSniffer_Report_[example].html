@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>UXSniffer Report — vue</title>
+  <title>UxSniffer Report — vue</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -24,7 +24,7 @@
   </style>
 </head>
 <body>
-  <h1>UXSniffer Report</h1>
+  <h1>UxSniffer Report</h1>
   <p class="meta">Project: vue &middot; Generated: 2026-05-02 17:25</p>
 
   <div class="cards">
@@ -69,13 +69,13 @@
   <table>
     <thead><tr><th>#</th><th>Smell</th><th>File</th><th>Message</th></tr></thead>
     <tbody>
-<tr><td>1</td><td>Large Vue.js component</td><td>LargeComponent_tooManyScriptLines.vue</td><td>Large component: script block has 133 lines (threshold: 128). Consider splitting logic into composables.</td></tr>
+<tr><td>1</td><td>Large Vue.js component</td><td>LargeComponent_tooManyScriptLines.vue</td><td>Large component: script block has 133 lines (threshold: 116). Consider splitting logic into composables.</td></tr>
 <tr><td>2</td><td>Direct DOM manipulation</td><td>DirectDom_multiple.vue</td><td>Direct DOM manipulation via 'getElementById', 'createElement', 'textContent' and 'appendChild'. Use Vue template refs instead.</td></tr>
 <tr><td>3</td><td>Force update / page reload</td><td>ForceUpdate_reload.vue</td><td>Avoid 'location.reload()'. Use Vue's reactivity or router navigation instead of full page reloads.</td></tr>
 <tr><td>4</td><td>Force update / page reload</td><td>ForceUpdate_both.vue</td><td>Avoid '$forceUpdate()' and 'location.reload()'. Redesign state so Vue's reactivity handles updates automatically.</td></tr>
-<tr><td>5</td><td>Large Vue.js file</td><td>LargeFile_bothViolations.vue</td><td>Too many imports: 21 (threshold: 20). This file may be taking on too many responsibilities.</td></tr>
-<tr><td>6</td><td>Large Vue.js component</td><td>LargeFile_bothViolations.vue</td><td>Large component: script block has 182 lines (threshold: 128). Consider splitting logic into composables.</td></tr>
-<tr><td>7</td><td>Large Vue.js component</td><td>LargeComponent_tooManyFunctions.vue</td><td>Large component: 5 functions defined (threshold: 4). Consider extracting logic into composables.</td></tr>
+<tr><td>5</td><td>Large Vue.js file</td><td>LargeFile_bothViolations.vue</td><td>Too many imports: 21 (threshold: 19). This file may be taking on too many responsibilities.</td></tr>
+<tr><td>6</td><td>Large Vue.js component</td><td>LargeFile_bothViolations.vue</td><td>Large component: script block has 182 lines (threshold: 116). Consider splitting logic into composables.</td></tr>
+<tr><td>7</td><td>Large Vue.js component</td><td>LargeComponent_tooManyFunctions.vue</td><td>Large component: 5 functions defined (threshold: 2). Consider extracting logic into composables.</td></tr>
 <tr><td>8</td><td>Props used in initial state</td><td>PropsInInitialState_multiple.vue</td><td>Props 'initialName' and 'initialCount' used to initialise reactive state. Use computed() to stay in sync with prop changes.</td></tr>
 <tr><td>9</td><td>Any type usage</td><td>AnyType_trigger.vue</td><td>TypeScript 'any' type used 3 times. This disables type checking and may hide errors. Define explicit types instead.</td></tr>
 <tr><td>10</td><td>Non-null assertion</td><td>NonNullAssertion_trigger.vue</td><td>Non-null assertion operator ('!') used. This may hide null/undefined errors at runtime. Use proper null checks instead.</td></tr>
@@ -84,17 +84,17 @@
 <tr><td>13</td><td>Enum with implicit values</td><td>EnumImplicit_trigger.vue</td><td>Enum 'Color' has implicit values. Assign explicit values to prevent reordering issues.</td></tr>
 <tr><td>14</td><td>Force update / page reload</td><td>ForceUpdate_forceUpdate.vue</td><td>Avoid '$forceUpdate()'. Redesign state so Vue's reactivity handles updates automatically.</td></tr>
 <tr><td>15</td><td>Uncontrolled form component</td><td>UncontrolledComponent_multiple.vue</td><td>2 uncontrolled form elements use a ref but have no v-model or :value binding. Bind values reactively instead.</td></tr>
-<tr><td>16</td><td>Large Vue.js file</td><td>LargeFile_tooManyImports.vue</td><td>Too many imports: 21 (threshold: 20). This file may be taking on too many responsibilities.</td></tr>
+<tr><td>16</td><td>Large Vue.js file</td><td>LargeFile_tooManyImports.vue</td><td>Too many imports: 21 (threshold: 19). This file may be taking on too many responsibilities.</td></tr>
 <tr><td>17</td><td>Too many props</td><td>TooManyProps_trigger.vue</td><td>Too many props: 14 defined (threshold: 13). Consider grouping related props into objects or splitting the component.</td></tr>
-<tr><td>18</td><td>Large Vue.js file</td><td>LargeFile_tooManyLines.vue</td><td>Large file: 224 lines (threshold: 218). Consider splitting into smaller components.</td></tr>
-<tr><td>19</td><td>Large Vue.js component</td><td>LargeFile_tooManyLines.vue</td><td>Large component: script block has 207 lines (threshold: 128). Consider splitting logic into composables.</td></tr>
+<tr><td>18</td><td>Large Vue.js file</td><td>LargeFile_tooManyLines.vue</td><td>Large file: 231 lines (threshold: 225). Consider splitting into smaller components.</td></tr>
+<tr><td>19</td><td>Large Vue.js component</td><td>LargeFile_tooManyLines.vue</td><td>Large component: script block has 214 lines (threshold: 116). Consider splitting logic into composables.</td></tr>
 <tr><td>20</td><td>Multiple booleans for state</td><td>MultipleBooleans_trigger.vue</td><td>Multiple booleans for state: 5 boolean refs defined (threshold: 4). Consider using an enum or union type to manage state transitions instead.</td></tr>
 <tr><td>21</td><td>Direct DOM manipulation</td><td>DirectDom_trigger.vue</td><td>Direct DOM manipulation via 'getElementById' and 'innerText'. Use Vue template refs instead.</td></tr>
 <tr><td>22</td><td>Inheritance instead of composition</td><td>Inheritance_trigger.vue</td><td>Inheritance via 'extends: BaseComponent' detected. Prefer composables or component composition over class-style inheritance.</td></tr>
     </tbody>
   </table>
 
-  <footer>Generated by <strong>UXSniffer</strong> — IntelliJ plugin for Vue.js UX smell detection</footer>
+  <footer>Generated by <strong>UxSniffer</strong> — IntelliJ plugin for Vue.js UX smell detection</footer>
 
   <script>
     new Chart(document.getElementById('pieChart'), {

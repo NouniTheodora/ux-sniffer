@@ -11,8 +11,8 @@
   </div>
 </template>
 
-<!-- SMELL: Large File — this file exceeds 218 lines (LOC_THRESHOLD).
-     Expected warning: "Large file: X lines (threshold: 218). Consider splitting into smaller components." -->
+<!-- SMELL: Large File — this file exceeds 225 lines (LOC_THRESHOLD).
+     Expected warning: "Large file: X lines (threshold: 225). Consider splitting into smaller components." -->
 
 <script setup>
 import { ref } from 'vue'
@@ -221,4 +221,11 @@ const s8 = ref(201)
 const t8 = ref(202)
 const u8 = ref(203)
 const v8 = ref(204)
+const w8 = ref(205)
+const x8 = ref(206)
+const y8 = ref(207)
+const z8 = ref(208)
+const a9 = ref(209)
+const b9 = ref(210)
+const c9 = ref(211)
 </script>

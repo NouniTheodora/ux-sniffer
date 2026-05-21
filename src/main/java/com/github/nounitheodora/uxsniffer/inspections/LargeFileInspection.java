@@ -14,8 +14,8 @@ import java.awt.*;
 
 public class LargeFileInspection extends AbstractVueSmellInspection {
 
-    public static final int DEFAULT_LOC_THRESHOLD = 218;
-    public static final int DEFAULT_IMPORTS_THRESHOLD = 20;
+    public static final int DEFAULT_LOC_THRESHOLD = 225;
+    public static final int DEFAULT_IMPORTS_THRESHOLD = 19;
 
     private int locThreshold = DEFAULT_LOC_THRESHOLD;
     private int importsThreshold = DEFAULT_IMPORTS_THRESHOLD;

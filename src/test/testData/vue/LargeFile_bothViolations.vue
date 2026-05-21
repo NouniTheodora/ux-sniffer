@@ -3,8 +3,8 @@
 </template>
 
 <!-- SMELL: Large File — this file triggers BOTH violations simultaneously.
-     Expected warning 1: "Large file: X lines (threshold: 218)..."
-     Expected warning 2: "Too many imports: 21 (threshold: 20)..." -->
+     Expected warning 1: "Large file: X lines (threshold: 225)..."
+     Expected warning 2: "Too many imports: 21 (threshold: 19)..." -->
 
 <script setup>
 import CompA from './CompA.vue'
@@ -188,4 +188,44 @@ const a7 = 157
 const b7 = 158
 const c7 = 159
 const d7 = 160
+const e7 = 161
+const f7 = 162
+const g7 = 163
+const h7 = 164
+const i7 = 165
+const j7 = 166
+const k7 = 167
+const l7 = 168
+const m7 = 169
+const n7 = 170
+const o7 = 171
+const p7 = 172
+const q7 = 173
+const r7 = 174
+const s7 = 175
+const t7 = 176
+const u7 = 177
+const v7 = 178
+const w7 = 179
+const x7 = 180
+const y7 = 181
+const z7 = 182
+const a8 = 183
+const b8 = 184
+const c8 = 185
+const d8 = 186
+const e8 = 187
+const f8 = 188
+const g8 = 189
+const h8 = 190
+const i8 = 191
+const j8 = 192
+const k8 = 193
+const l8 = 194
+const m8 = 195
+const n8 = 196
+const o8 = 197
+const p8 = 198
+const q8 = 199
+const r8 = 200
 </script>

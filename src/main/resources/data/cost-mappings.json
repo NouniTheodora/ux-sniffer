@@ -3,7 +3,7 @@
     "version": "1.1.0",
     "source": "Mapping between PAF model costs & UX smells",
     "lastUpdated": "2026-05-02",
-    "description": "PAF (Prevention-Appraisal-Failure) quality cost mappings for UX code smells detected by UXSniffer"
+    "description": "PAF (Prevention-Appraisal-Failure) quality cost mappings for UX code smells detected by UxSniffer"
   },
   "smells": [
     {

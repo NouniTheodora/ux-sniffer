@@ -4,8 +4,8 @@
   <div>Too many imports example</div>
 </template>
 
-<!-- SMELL: Large File — this file has 21 imports (IMPORTS_THRESHOLD = 20).
-     Expected warning: "Too many imports: 21 (threshold: 20). This file may be taking on too many responsibilities." -->
+<!-- SMELL: Large File — this file has 21 imports (IMPORTS_THRESHOLD = 19).
+     Expected warning: "Too many imports: 21 (threshold: 19). This file may be taking on too many responsibilities." -->
 
 <script setup>
 import CompA from './CompA.vue'

@@ -5,7 +5,7 @@
 <!--  - What it contributes to the IDE (right now: one tool window) -->
 <idea-plugin>
     <id>com.github.nounitheodora.uxsniffer</id>
-    <name>UXSniffer</name>
+    <name>UxSniffer</name>
     <vendor>Nouni Theodora</vendor>
 
     <depends>com.intellij.modules.platform</depends>
@@ -19,7 +19,7 @@
             serviceImplementation="com.github.nounitheodora.uxsniffer.quality.CostMapper"/>
 
         <toolWindow
-            id="UXSniffer"
+            id="UxSniffer"
             anchor="bottom"
             factoryClass="com.github.nounitheodora.uxsniffer.toolwindow.UxToolWindowFactory"/>
 

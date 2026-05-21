@@ -60,7 +60,7 @@ public class LargeComponentInspectionTest {
 
     @Test
     public void testCountFunctions_atThreshold() {
-        String script = "function a() {}\nfunction b() {}\nfunction c() {}\nfunction d() {}\n";
+        String script = "function a() {}\nfunction b() {}\n";
         assertEquals(LargeComponentInspection.DEFAULT_FUNCTIONS_THRESHOLD, inspection.countFunctions(script));
         assertFalse(inspection.countFunctions(script) > LargeComponentInspection.DEFAULT_FUNCTIONS_THRESHOLD);
     }

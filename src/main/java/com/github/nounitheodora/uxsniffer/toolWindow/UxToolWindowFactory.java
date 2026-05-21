@@ -93,10 +93,10 @@ public class UxToolWindowFactory implements ToolWindowFactory {
             String html = HtmlReportExporter.generate(currentFindings, projectName, basePath, currentExcludedFiles);
 
             FileSaverDescriptor descriptor = new FileSaverDescriptor(
-                    "Export UXSniffer Report", "Save HTML report", "html");
+                    "Export UxSniffer Report", "Save HTML report", "html");
             FileSaverDialog dialog = FileChooserFactory.getInstance()
                     .createSaveFileDialog(descriptor, project);
-            String defaultFileName = "UXSniffer_Report_" + projectName.replaceAll("[^a-zA-Z0-9._-]", "_") + ".html";
+            String defaultFileName = "UxSniffer_Report_" + projectName.replaceAll("[^a-zA-Z0-9._-]", "_") + ".html";
             VirtualFileWrapper wrapper = dialog.save((com.intellij.openapi.vfs.VirtualFile) null, defaultFileName);
             if (wrapper != null) {
                 try {
@@ -117,10 +117,10 @@ public class UxToolWindowFactory implements ToolWindowFactory {
             String json = JsonReportExporter.generate(currentFindings, projectName, basePath, currentExcludedFiles);
 
             FileSaverDescriptor descriptor = new FileSaverDescriptor(
-                    "Export UXSniffer JSON Report", "Save JSON report", "json");
+                    "Export UxSniffer JSON Report", "Save JSON report", "json");
             FileSaverDialog dialog = FileChooserFactory.getInstance()
                     .createSaveFileDialog(descriptor, project);
-            String defaultFileName = "UXSniffer_" + projectName.replaceAll("[^a-zA-Z0-9._-]", "_") + ".json";
+            String defaultFileName = "UxSniffer_" + projectName.replaceAll("[^a-zA-Z0-9._-]", "_") + ".json";
             VirtualFileWrapper wrapper = dialog.save((com.intellij.openapi.vfs.VirtualFile) null, defaultFileName);
             if (wrapper != null) {
                 try {
